@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dragon Wok | Chinese Food Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <header class="site-header">
+    <a href="#home" class="logo"><span>龍</span> Dragon Wok</a>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#signature">Dishes</a>
+      <a href="#story">Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#order">Order</a>
+    </nav>
+    <a class="header-btn" href="#order">Reserve</a>
+  </header>
+
+  <main id="home">
+    <section class="hero-section">
+      <div class="lantern lantern-left">🏮</div>
+      <div class="lantern lantern-right">🏮</div>
+
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Authentic Chinese Cuisine</span>
+        <h1>Fresh wok flavors, premium Chinese dining.</h1>
+        <p>Animated restaurant website with a bigger circular food slider, smooth sections, dish cards, story blocks, gallery and online order area.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="primary-btn">View Menu</a>
+          <a href="#signature" class="ghost-btn">Signature Dishes</a>
+        </div>
+        <div class="stats-row">
+          <div><strong>4.9</strong><span>Customer Rating</span></div>
+          <div><strong>35+</strong><span>Chinese Dishes</span></div>
+          <div><strong>20m</strong><span>Delivery Time</span></div>
+        </div>
+      </div>
+
+      <div class="circle-area reveal" aria-label="Large animated circular food slider">
+        <div class="steam s1"></div>
+        <div class="steam s2"></div>
+        <div class="steam s3"></div>
+        <div class="circle-orbit"></div>
+        <div class="carousel">
+          <div class="slide active" data-name="Szechuan Steak" data-price="$18.99"><img src="images/food-img-1.png" alt="Szechuan Steak"></div>
+          <div class="slide" data-name="Dragon Dumplings" data-price="$11.99"><img src="images/food-img-2.png" alt="Dragon Dumplings"></div>
+          <div class="slide" data-name="Roasted Duck Plate" data-price="$21.99"><img src="images/food-img-3.png" alt="Roasted Duck Plate"></div>
+          <div class="slide" data-name="Orange Chicken Rice" data-price="$15.99"><img src="images/food-img-4.png" alt="Orange Chicken Rice"></div>
+        </div>
+        <div class="dish-info">
+          <span>Today Special</span>
+          <h2 id="dishName">Szechuan Steak</h2>
+          <p id="dishPrice">$18.99</p>
+        </div>
+        <div class="controls" aria-label="Food slider controls">
+          <a href="#" data-index="1" class="active"><img src="images/control-img-1.png" alt="Dish 1"></a>
+          <a href="#" data-index="2"><img src="images/control-img-2.png" alt="Dish 2"></a>
+          <a href="#" data-index="3"><img src="images/control-img-3.png" alt="Dish 3"></a>
+          <a href="#" data-index="4"><img src="images/control-img-4.png" alt="Dish 4"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-section">
+      <div class="marquee-track">
+        <span>Dim Sum</span><span>Hot Pot</span><span>Chow Mein</span><span>Peking Duck</span><span>Szechuan Spice</span><span>Fresh Wok</span>
+        <span>Dim Sum</span><span>Hot Pot</span><span>Chow Mein</span><span>Peking Duck</span><span>Szechuan Spice</span><span>Fresh Wok</span>
+      </div>
+    </section>
+
+    <section class="section signature-section" id="signature">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Animated dish selector</span>
+        <h2>Popular Chinese food items</h2>
+        <p>Hover cards with smooth image movement and price tags.</p>
+      </div>
+      <div class="signature-grid">
+        <article class="signature-card reveal"><img src="images/food-img-1.png" alt="Steak"><span>Wok Grilled</span><h3>Szechuan Steak</h3><p>Black pepper, chili oil, greens and golden potato wedges.</p><b>$18.99</b></article>
+        <article class="signature-card reveal"><img src="images/food-img-2.png" alt="Dumplings"><span>Starter</span><h3>Dragon Dumplings</h3><p>Soft dumplings with spicy house dipping sauce.</p><b>$11.99</b></article>
+        <article class="signature-card reveal"><img src="images/food-img-3.png" alt="Duck"><span>Chef Plate</span><h3>Roasted Duck</h3><p>Roasted duck plate with herbs, greens and creamy sauce.</p><b>$21.99</b></article>
+        <article class="signature-card reveal"><img src="images/food-img-4.png" alt="Chicken"><span>Rice Bowl</span><h3>Orange Chicken</h3><p>Chicken, broccoli, carrots, orange glaze and steamed rice.</p><b>$15.99</b></article>
+      </div>
+    </section>
+
+    <section class="section category-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Food Categories</span>
+        <h2>Everything a Chinese restaurant website needs</h2>
+      </div>
+      <div class="category-grid">
+        <div class="category-card reveal"><span>🥟</span><h3>Dim Sum</h3><p>Dumplings, wontons, buns and crispy starters.</p></div>
+        <div class="category-card reveal"><span>🍜</span><h3>Noodles</h3><p>Chow mein, spicy noodles and wok-fried specials.</p></div>
+        <div class="category-card reveal"><span>🍚</span><h3>Rice Bowls</h3><p>Fried rice, orange chicken rice and family bowls.</p></div>
+        <div class="category-card reveal"><span>🍲</span><h3>Hot Pot</h3><p>Warm soups, hot pot nights and shared meals.</p></div>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-title reveal">
+        <span class="eyebrow">Sticky Chinese food story</span>
+        <h2>From fresh prep to hot wok plating.</h2>
+        <p>Scroll section inspired by your provided idea, but adjusted for food content and better spacing.</p>
+      </div>
+      <div class="story-layout">
+        <nav class="timeline-nav">
+          <a href="#story1" class="active"><span>01</span><b>Fresh Prep</b><small>Vegetables and sauces prepared daily.</small></a>
+          <a href="#story2"><span>02</span><b>Hot Wok</b><small>Fast flame cooking and bold flavors.</small></a>
+          <a href="#story3"><span>03</span><b>Plating</b><small>Premium food presentation.</small></a>
+          <a href="#story4"><span>04</span><b>Delivery</b><small>Packed fresh for quick delivery.</small></a>
+        </nav>
+        <div class="story-panels">
+          <section id="story1" class="story-panel"><div><span>01</span><h3>Fresh ingredients every morning.</h3><p>Crunchy vegetables, herbs, spice blends and signature sauces are prepared before service starts.</p></div><img src="images/food-img-1.png" alt="Fresh ingredients"></section>
+          <section id="story2" class="story-panel"><div><span>02</span><h3>High heat wok cooking.</h3><p>The menu highlights smoky wok flavor, spicy Szechuan sauce, garlic soy glaze and fast tossing.</p></div><img src="images/food-img-4.png" alt="Wok cooking"></section>
+          <section id="story3" class="story-panel"><div><span>03</span><h3>Plated for a premium feel.</h3><p>Large dish imagery, animated cards and elegant spacing make the site look restaurant-ready.</p></div><img src="images/food-img-3.png" alt="Premium plating"></section>
+          <section id="story4" class="story-panel"><div><span>04</span><h3>Fast takeaway and delivery.</h3><p>Customers can order online, reserve a table or explore combo deals from the bottom sections.</p></div><img src="images/food-img-2.png" alt="Delivery"></section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Full Menu</span>
+        <h2>Choose your favorite dish</h2>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card reveal"><span>Noodles</span><h3>Chow Mein Supreme</h3><p>Egg noodles, vegetables and soy garlic sauce.</p><b>$13.99</b></div>
+        <div class="menu-card reveal"><span>Rice</span><h3>Yangzhou Fried Rice</h3><p>Classic fried rice with vegetables and sesame aroma.</p><b>$12.99</b></div>
+        <div class="menu-card reveal"><span>Starter</span><h3>Crystal Dumplings</h3><p>Steamed dumplings with spicy soy dip.</p><b>$10.99</b></div>
+        <div class="menu-card reveal"><span>Spicy</span><h3>Mapo Tofu Bowl</h3><p>Soft tofu, chili bean sauce and steamed rice.</p><b>$14.49</b></div>
+        <div class="menu-card reveal"><span>Soup</span><h3>Hot & Sour Soup</h3><p>Warm tangy soup with mushrooms and tofu.</p><b>$7.99</b></div>
+        <div class="menu-card reveal"><span>Combo</span><h3>Family Dragon Deal</h3><p>Two mains, two sides, dumplings and drinks.</p><b>$39.99</b></div>
+      </div>
+    </section>
+
+    <section class="section process-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>Quick order flow</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step reveal"><b>01</b><h3>Pick your dish</h3><p>Choose noodles, rice bowls, dumplings or chef specials.</p></div>
+        <div class="process-step reveal"><b>02</b><h3>Dine-in or delivery</h3><p>Select table booking, takeaway, or home delivery.</p></div>
+        <div class="process-step reveal"><b>03</b><h3>Enjoy it hot</h3><p>Fresh wok flavor served fast with premium packaging.</p></div>
+      </div>
+    </section>
+
+    <section class="deal-section">
+      <div class="deal-card reveal">
+        <img src="images/food-img-4.png" alt="Family deal">
+        <div>
+          <span class="eyebrow">Chef Special</span>
+          <h2>20% off your first online order.</h2>
+          <p>Use this promo section for seasonal deals, family combos, buffet nights or lunch specials.</p>
+          <a href="#order" class="primary-btn">Order Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Food Gallery</span>
+        <h2>Large visual gallery section</h2>
+      </div>
+      <div class="gallery-grid">
+        <img class="reveal" src="images/food-img-1.png" alt="Gallery dish 1">
+        <img class="reveal" src="images/food-img-2.png" alt="Gallery dish 2">
+        <img class="reveal" src="images/food-img-3.png" alt="Gallery dish 3">
+        <img class="reveal" src="images/food-img-4.png" alt="Gallery dish 4">
+      </div>
+    </section>
+
+    <section class="section testimonials-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Reviews</span>
+        <h2>What customers say</h2>
+      </div>
+      <div class="review-grid">
+        <article class="review-card reveal"><p>“The animated menu feels premium and the food presentation looks amazing.”</p><b>— Ayesha</b></article>
+        <article class="review-card reveal"><p>“Big slider, clean sections and strong Chinese restaurant theme.”</p><b>— Hamza</b></article>
+        <article class="review-card reveal"><p>“The sticky story and gallery make the website feel complete.”</p><b>— Sara</b></article>
+      </div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="order-copy reveal">
+        <span class="eyebrow">Order Online</span>
+        <h2>Reserve a table or place your food order.</h2>
+        <p>Final call-to-action section for restaurant booking and delivery requests.</p>
+      </div>
+      <form class="order-form reveal">
+        <input type="text" placeholder="Your name" />
+        <input type="tel" placeholder="Phone number" />
+        <select><option>Select order type</option><option>Dine-in</option><option>Takeaway</option><option>Delivery</option></select>
+        <button type="button" class="primary-btn">Send Request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2026 Dragon Wok Chinese Restaurant. Animated website preview.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
